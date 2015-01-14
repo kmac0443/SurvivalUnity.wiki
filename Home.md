@@ -17,3 +17,15 @@ Bill McGreaham
 Daniel Ricks (daniel dot ricks2 at gmail dot com)
 
 Eric Hatch
+
+
+##Team Roles
+
+Not all inclusive list of roles (come up with one if you'd like):
+- Manager - organizes team and keeping track of progress
+- Artist(s) - works on artwork (their own or from online) for unity use.
+- Script Writer(s) - prepares scripts in C# or JavaScript that will interact with Unity Objects
+- Unity Designer(s) - organizes scripts and artwork to form game system
+- System Designer(s) - problem solving to discover best solutions to creating game
+
+Put here what kind of roles you would be interested in and why:
