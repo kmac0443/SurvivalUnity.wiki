@@ -2,7 +2,7 @@
 
 Kevin MacMaster (macmaster.kevin@gmail.com)
 
-Nathan Watterson
+Nathan Watterson (nwatterson@gmail.com)
 
 Chase Davies (chase.p.davies@gmail.com)
 
