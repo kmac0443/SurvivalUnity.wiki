@@ -29,7 +29,7 @@ Not all inclusive list of roles (come up with one if you'd like):
 - System Designer(s) - problem solving to discover best solutions to creating game
 
 Put here what kind of roles you would be interested in and why:
--
+
 
 ##Basic Ideas for Game
 
@@ -40,4 +40,3 @@ Some kinds of input we are looking for:
 - Other ideas that we can use in the game
 
 Put any ideas for how you think the game should work:
--
