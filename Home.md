@@ -14,6 +14,6 @@ Wyatt Hepler (wyatt.hepler@gmail.com)
 
 Bill McGreaham
 
-Daniel Ricks
+Daniel Ricks (daniel.ricks2@gmail.com)
 
 Eric Hatch
