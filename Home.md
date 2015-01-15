@@ -49,7 +49,8 @@ Put any ideas for how you think the game should work:
 Here are some Ideas from game already in existence that we can mimic features we like.
 - (3D) Unturned: Minecraft styled blocky, build, mine, survive
 - (2D) Terraria: Minecraft mechanics, simple crafting, enemies
-- (3D) Rust:
+- (2D) Wayward: Continuous Turn-Based Survival 
+- (3D) Rust
 - (3D) The Long Dark: Wilderness survival game on Steam, survive in barren, wintery wilderness
 - (3D) State of Decay: This is a zombie game, but has community survival mechanics - see community survival below
 
