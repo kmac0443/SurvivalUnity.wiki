@@ -25,7 +25,7 @@ Not all inclusive list of roles (come up with one if you'd like):
 - Script Writer(s) - prepares scripts in C# or JavaScript that will interact with Unity
 - Unity Designer(s) - organizes scripts and artwork to form game system
 - System Designer(s) - problem solving to discover best solutions to creating game
-- Writer(s)???? - writing whatever story, dialogue, instructions, or other text we have in the game
+- Writer(s) - writing whatever story, dialogue, instructions, or other text we have in the game
 
 Some Ideas:
 - Chief Architect - Code style, Repository Manager, Code Nazi... etc. (similar to System Designer)
@@ -53,11 +53,13 @@ Here are some Ideas from game already in existence that we can mimic features we
 - (2D) Terraria: Minecraft mechanics, simple crafting, enemies
 - (3D) Rust:
 - (3D) The Long Dark: Wilderness survival game on Steam, survive in barren, wintery wilderness
+- (3D) State of Decay: This is a zombie game, but has community survival mechanics - see community survival below
 
 ### Game mechanics ideas
 Two survival game types come to mind:
 - Apocalyptic survival. Survive as long as possible after a catastrophic event (global thermonuclear war, asteroid strike, devastating virus, Facebook outage, etc.). The player might build a fort, stockpile useful items, etc.
 - Survive a specific situation. You would need to survive until you are rescued or make it to safety. For example, survive a tsunami or earthquake, getting lost in the woods, a plane crash on an island, etc. This could be story-driven with a specific objective. In a fully realized form of a game like this, there could be multiple scenarios to survive.
+- Community survival - you play as a specific character (or can switch characters), but have a group of people (i.e. a family) that you're trying to help survive as well in whatever environment we decide on. You could recruit other survivors that you meet. See State of Decay on Steam - this game has community survival.
 
 Possible settings:
 - Urban, a devastated city
