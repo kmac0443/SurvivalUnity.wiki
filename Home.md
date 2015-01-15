@@ -46,6 +46,6 @@ Some kinds of input we are looking for:
 Put any ideas for how you think the game should work:
 
 Here are some Ideas from game already in existence that we can mimic features we like.
-- (3D) Minecraft styled blocky, build, mine, survive
-- (2D) Terreria is great example
-- (3D) Rust
+- (3D) Unturned: Minecraft styled blocky, build, mine, survive
+- (2D) Terraria: Minecraft mechanics, simple crafting, enemies
+- (3D) Rust:
