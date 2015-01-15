@@ -34,6 +34,7 @@ Some Ideas:
 Put here what kind of roles you would be interested in and why:
 - Nate - Script writer, System Designer
 - Wyatt - Unity designer, script writer, or system designer
+- Daniel - Manager, System Designer
 
 ##Basic Ideas for Game
 
