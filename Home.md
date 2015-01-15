@@ -35,6 +35,7 @@ Put here what kind of roles you would be interested in and why:
 - Jeremy - script writer,  system designer or unity designer.  I have pretty good experience in java script and c#. Some of my first programming experiences was modding video games in c#. Cs340 gave me lots of experience in js with the building of Catan.  I'm willing to learn about unity but have no artistic/modeling abilities.  
 - Eric - Script Writer, Manager, Unity Designer
 - Chase - Script Writer, Unity Designer, System Designer, Writer - I have experience in both C# and JS, but very limited Unity experience. I would be willing to learn, however. Basically, I have no artistic ability and would be terrible at asset creation. I do have creative writing experience, so if we want to have any story or dialogue I could help with that.
+- Kevin - Manager, Unity Designer, System Designer - I am really willing to learn any role I need to so that we can find success in the this project.  I have experience in Unity (though I am definitely no expert) and building educational games.
 
 ##Basic Ideas for Game
 
