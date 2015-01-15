@@ -28,8 +28,11 @@ Not all inclusive list of roles (come up with one if you'd like):
 - Unity Designer(s) - organizes scripts and artwork to form game system
 - System Designer(s) - problem solving to discover best solutions to creating game
 
-Put here what kind of roles you would be interested in and why:
+Some Ideas:
+- Chief Architect - Code style, Repository Manager, Code Nazi... etc. (similar to System Designer)
 
+Put here what kind of roles you would be interested in and why:
+Nate - Script writer, System Designer
 
 ##Basic Ideas for Game
 
@@ -40,3 +43,8 @@ Some kinds of input we are looking for:
 - Other ideas that we can use in the game
 
 Put any ideas for how you think the game should work:
+
+Here are some Ideas from game already in existence that we can mimic features we like.
+- (3D) Minecraft styled blocky, build, mine, survive
+- (2D) Terreria is great example
+- (3D) Rust
