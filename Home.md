@@ -14,7 +14,7 @@ Wyatt Hepler (wyatt.hepler@gmail.com)
 
 Bill McGreaham (machinegunhairy@gmail.com)
 
-Daniel Ricks (daniel dot ricks2 at gmail dot com)
+Daniel Ricks (daniel.ricks2@gmail.com)
 
 Eric Hatch (ehatch90@gmail.com)
 
