@@ -25,6 +25,7 @@ Not all inclusive list of roles (come up with one if you'd like):
 - Script Writer(s) - prepares scripts in C# or JavaScript that will interact with Unity
 - Unity Designer(s) - organizes scripts and artwork to form game system
 - System Designer(s) - problem solving to discover best solutions to creating game
+- Writer(s)???? - writing whatever story, dialogue, instructions, or other text we have in the game
 
 Some Ideas:
 - Chief Architect - Code style, Repository Manager, Code Nazi... etc. (similar to System Designer)
@@ -35,6 +36,7 @@ Put here what kind of roles you would be interested in and why:
 - Daniel - Manager, System Designer
 - Jeremy - script writer,  system designer or unity designer.  I have pretty good experience in java script and c#. Some of my first programming experiences was modding video games in c#. Cs340 gave me lots of experience in js with the building of Catan.  I'm willing to learn about unity but have no creative/modeling abilities.  
 - Eric - Script Writer, Manager, Unity Designer
+- Chase - Script Writer, Unity Designer, System Designer, Writer - I have experience in both C# and JS, but very limited Unity experience. I would be willing to learn, however. Basically, I have no artistic ability and would be terrible at asset creation. I do have creative writing experience, so if we want to have any story or dialogue I could help with that.
 
 ##Basic Ideas for Game
 
@@ -50,6 +52,7 @@ Here are some Ideas from game already in existence that we can mimic features we
 - (3D) Unturned: Minecraft styled blocky, build, mine, survive
 - (2D) Terraria: Minecraft mechanics, simple crafting, enemies
 - (3D) Rust:
+- (3D) The Long Dark: Wilderness survival game on Steam, survive in barren, wintery wilderness
 
 ### Game mechanics ideas
 Two survival game types come to mind:
