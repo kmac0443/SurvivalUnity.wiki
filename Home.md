@@ -32,7 +32,8 @@ Some Ideas:
 - Chief Architect - Code style, Repository Manager, Code Nazi... etc. (similar to System Designer)
 
 Put here what kind of roles you would be interested in and why:
-Nate - Script writer, System Designer
+- Nate - Script writer, System Designer
+- Wyatt - Unity designer, script writer, or system designer
 
 ##Basic Ideas for Game
 
