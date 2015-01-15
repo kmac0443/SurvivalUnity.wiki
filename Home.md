@@ -16,7 +16,7 @@ Bill McGreaham
 
 Daniel Ricks (daniel dot ricks2 at gmail dot com)
 
-Eric Hatch
+Eric Hatch (ehatch90@gmail.com)
 
 
 ##Team Roles
