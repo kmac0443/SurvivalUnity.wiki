@@ -49,3 +49,28 @@ Here are some Ideas from game already in existence that we can mimic features we
 - (3D) Unturned: Minecraft styled blocky, build, mine, survive
 - (2D) Terraria: Minecraft mechanics, simple crafting, enemies
 - (3D) Rust:
+
+### Game mechanics ideas
+Two survival game types come to mind:
+- Apocalyptic survival. Survive as long as possible after a catastrophic event (global thermonuclear war, asteroid strike, devastating virus, Facebook outage, etc.). The player might build a fort, stockpile useful items, etc.
+- Survive a specific situation. You would need to survive until you are rescued or make it to safety. For example, survive a tsunami or earthquake, getting lost in the woods, a plane crash on an island, etc. This could be story-driven with a specific objective. In a fully realized form of a game like this, there could be multiple scenarios to survive.
+
+Possible settings:
+- Urban, a devastated city
+- Rural or small town
+- Wilderness
+- Submarine, aircraft carrier, or boat
+- Island
+- A large building (lost in IKEA!)
+- Space station or spaceship
+- Outpost on an inhospitable planet
+
+Potential "enemies" (depend on setting and type of game):
+- starvation
+- the elements
+- time (e.g. running out of oxygen)
+- disease
+- radiation
+- hostile creatures
+- hostile humans
+- health (e.g. you start injured)
