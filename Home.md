@@ -34,6 +34,7 @@ Put here what kind of roles you would be interested in and why:
 - Wyatt - Unity designer, script writer, or system designer
 - Daniel - Manager, System Designer
 - Jeremy - script writer,  system designer or unity designer.  I have pretty good experience in java script and c#. Some of my first programming experiences was modding video games in c#. Cs340 gave me lots of experience in js with the building of Catan.  I'm willing to learn about unity but have no creative/modeling abilities. 
+-Eric - Script Writer, Manager, Unity Designer
 
 ##Basic Ideas for Game
 
