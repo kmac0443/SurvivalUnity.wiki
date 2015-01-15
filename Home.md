@@ -6,7 +6,7 @@ Nathan Watterson (nwatterson@gmail.com)
 
 Chase Davies (chase.p.davies@gmail.com)
 
-Jeremy London Ldstrumpet@gmail.com
+Jeremy London (Ldstrumpet@gmail.com)
 
 Wyatt Hepler (wyatt.hepler@gmail.com)
 
