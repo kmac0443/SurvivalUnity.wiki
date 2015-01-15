@@ -26,8 +26,6 @@ Not all inclusive list of roles (come up with one if you'd like):
 - Unity Designer(s) - organizes scripts and artwork to form game system
 - System Designer(s) - problem solving to discover best solutions to creating game
 - Writer(s) - writing whatever story, dialogue, instructions, or other text we have in the game
-
-Some Ideas:
 - Chief Architect - Code style, Repository Manager, Code Nazi... etc. (similar to System Designer)
 
 Put here what kind of roles you would be interested in and why:
