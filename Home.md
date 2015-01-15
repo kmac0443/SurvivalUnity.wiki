@@ -12,7 +12,7 @@ Colter Anderson
 
 Wyatt Hepler (wyatt.hepler@gmail.com)
 
-Bill McGreaham
+Bill McGreaham (machinegunhairy@gmail.com)
 
 Daniel Ricks (daniel dot ricks2 at gmail dot com)
 
