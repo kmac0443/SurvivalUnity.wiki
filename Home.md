@@ -8,8 +8,6 @@ Chase Davies (chase.p.davies@gmail.com)
 
 Jeremy London Ldstrumpet@gmail.com
 
-Colter Anderson
-
 Wyatt Hepler (wyatt.hepler@gmail.com)
 
 Bill McGreaham (machinegunhairy@gmail.com)
