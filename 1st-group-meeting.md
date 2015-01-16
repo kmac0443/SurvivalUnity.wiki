@@ -17,11 +17,13 @@ Possible Apocalyptic Events:
 * A Disease. (Note that the disease will most likely not lead to "zombie-ism"...not just another zombie game)
 * Realism or Fantasy?..We had been leaning more towards realism and still the survival element.
 
+Just realized that Kevin also put some stuff decide from the meeting on the page entitled design. You may want to check out that page as well for a little more info on things discussed.
 ## Stuff to work on
 
 * Research on stuff you are interested in.
 * Download unity. Poke around with it. Watch Unity 2D tutorials/unity tutorials in general
 * Go to whenisgood.net link to let me know when we can meet up in the future because we still need to hash a lot of things out before we can really move forward with much. We discussed meeting on Monday if people are okay meeting over the holiday just so we can nail things down more quickly. Otherwise we will probably meet later. Anyway just let me know what times are available for you by going to this link http://whenisgood.net/x9ecrnz and selecting the times.
+
 
 If you have any questions, complaints, concerns or criticisms please email me (Eric) at ehatch90@gmail.com.
 
