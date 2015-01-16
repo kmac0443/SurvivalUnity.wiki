@@ -17,7 +17,7 @@ Possible Apocalyptic Events:
 * A Disease. (Note that the disease will most likely not lead to "zombie-ism"...not just another zombie game)
 * Realism or Fantasy?..We had been leaning more towards realism and still the survival element.
 
-Just realized that Kevin also put some stuff decide from the meeting on the page entitled design. You may want to check out that page as well for a little more info on things discussed.
+Just realized that Kevin also put some stuff decided on from the meeting on the page entitled design. You may want to check out that page as well for a little more info on things discussed.
 ## Stuff to work on
 
 * Research on stuff you are interested in.
