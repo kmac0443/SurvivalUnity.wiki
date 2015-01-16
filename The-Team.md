@@ -1,20 +1,20 @@
 ##The Team
 
-Kevin MacMaster (macmaster.kevin@gmail.com)
+Kevin MacMaster (macmaster.kevin@gmail.com) - Chief Architect
 
-Nathan Watterson (nwatterson@gmail.com)
+Nathan Watterson (nwatterson@gmail.com) - Script Lead
 
-Chase Davies (chase.p.davies@gmail.com)
+Chase Davies (chase.p.davies@gmail.com) - Story-line Designer
 
-Jeremy London (ldstrumpet@gmail.com)
+Jeremy London (ldstrumpet@gmail.com) - System Designer
 
-Wyatt Hepler (wyatt.hepler@gmail.com)
+Wyatt Hepler (wyatt.hepler@gmail.com) - Lead Unity Developer
 
-Bill McGreaham (machinegunhairy@gmail.com)
+Bill McGreaham (machinegunhairy@gmail.com) - Creative Director
 
-Daniel Ricks (daniel.ricks2@gmail.com)
+Daniel Ricks (daniel.ricks2@gmail.com) - Assistant Creative Director
 
-Eric Hatch (ehatch90@gmail.com)
+Eric Hatch (ehatch90@gmail.com) - Manager
 
 
 ##Team Roles
