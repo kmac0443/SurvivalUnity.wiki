@@ -3,7 +3,7 @@
 ## Things decided on and pretty much set in stone. 
 (probably could be fought if they are for some reason horrible to you, email Kevin, or myself (Eric), if you are in this boat...sooner the better. Otherwise, set in stone).
 
-* The game will be 2D...probably "isomorphic"...(look that up, I wasn't sure what it was at the time either.
+* The game will be 2D...probably "isometric"...(http://gamedev.stackexchange.com/questions/22277/difference-between-orthogonal-map-and-isometric-map) 
 * When = the Late 1800's. We have decided that it will also be post apocalyptic from that time period. So imagine if the timeline of earth had a catastrophe happen at this time period.
 * Where = Earth, and probably Europe (or a fictional place like Europe).
 
