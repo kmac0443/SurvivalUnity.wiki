@@ -1,12 +1,4 @@
-###Story
-* Setting: Europe during the late Industrial Revolution (late 1800s)
-* Technology: Steam-punk feel. Some people have the ability to invent stuff.
-* Catastrophic event: Volcanic eruption (MT. Etna?). Ash fallout (3-6 inches or feet).
-* NPC Generation: Randomized hostile or friendly.  
-* Plot: Generic Area, Generic Time period. 
-* Character Backstory: Wait for Nate.
-* Command base NPC that will do actions.  
-* Modular people (ability to find people that don't do much).
+###[Setting_Story](https://github.com/kmac0443/SurvivalUnity/wiki/Setting---Story)
 
 ###Mechanics
 * 2D Environment Isometric
