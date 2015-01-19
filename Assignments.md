@@ -1,6 +1,6 @@
 Chase
 
-- [ ] Design City Layout
+- [x] Design City Layout
 - [ ] Design Character Backgrounds
 
 Kevin 
