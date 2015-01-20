@@ -7,10 +7,8 @@ Intelligence: mostly used for crafting checks
 Dexterity: sprint longer, lock-picking (if included in mechanics)  
 
 <b>C S I D - Class, starting advantage</b>  
-1 1 0 0 - Blacksmith, starts with weapon crafting knowledge  (maybe 1 0 1 0)
-
-1 0 1 0 - Farmer, starts with farming tool crafting knowledge  (maybe 1 1 0 0)
-
+1 1 0 0 - Blacksmith, starts with weapon crafting knowledge  (maybe 1 0 1 0)  
+1 0 1 0 - Farmer, starts with farming tool crafting knowledge  (maybe 1 1 0 0)  
 1 0 0 1 - Craftsman, starts with a general but spotty crafting knowledge  
 0 1 1 0 - Bailiff, starts with weapons  
 0 1 0 1 - Thief, starts with valuables  
