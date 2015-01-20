@@ -2,7 +2,7 @@
 
 ###[Class System](https://github.com/kmac0443/SurvivalUnity/wiki/Class-System)
 
-###[Player Attributes](https://github.com/kmac0443/SurvivalUnity/wiki/Attributes)
+###[Attributes](https://github.com/kmac0443/SurvivalUnity/wiki/Attributes)
 
 ###Mechanics
 * 2D Environment Isometric
