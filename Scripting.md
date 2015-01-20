@@ -1,6 +1,6 @@
 ### Trello:
 
-<insert link to Trello board here>
+... insert link to Trello board here... 
 
 ### Areas Needed:
 
