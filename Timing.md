@@ -12,3 +12,4 @@
  - Character can choose to sleep anywhere at any time, but does not get to choose the length of time they sleep.  Location of sleep has effect on length and quality.
  - Character can go without water for 72 hours without dying (although there should be adverse affects after the first day).
  - Character can go without food for 3 weeks without dying (but eating doesn't replenish hunger quickly and adverse affects after second day).
+ - Stamina slowly deteriorates as the day goes on.  More labor intensive activities reduce stamina more quickly.
