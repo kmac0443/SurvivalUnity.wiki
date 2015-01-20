@@ -1,11 +1,3 @@
-###[Attributes](https://github.com/kmac0443/SurvivalUnity/wiki/Attributes)
-
-###[Class System](https://github.com/kmac0443/SurvivalUnity/wiki/Class-System)
-
-###[Setting Story](https://github.com/kmac0443/SurvivalUnity/wiki/Setting---Story)
-
-###[Scripting](https://github.com/kmac0443/SurvivalUnity/wiki/Scripting)
-
 ###Mechanics
 * 2D Environment Isometric
 * Post-Apocalyptic
