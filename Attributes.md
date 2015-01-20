@@ -1,6 +1,6 @@
 # Stats
 * constitution - health, sick, food,
-* strength - damage taken, damage received
+* strength - damage dealt / received
 * intelligence - crafting
 * dexterity - sprinting, lockpicking, 
 
