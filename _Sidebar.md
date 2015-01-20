@@ -5,5 +5,6 @@
     * [Class Systems](https://github.com/kmac0443/SurvivalUnity/wiki/Class-System)
     * [Scripting](https://github.com/kmac0443/SurvivalUnity/wiki/Scripting)
     * [Story/Setting](https://github.com/kmac0443/SurvivalUnity/wiki/Setting---Story)
+    * [Survival Methods](https://github.com/kmac0443/SurvivalUnity/wiki/Survival-Methods)
 * [The Team](https://github.com/kmac0443/SurvivalUnity/wiki/The-Team)
 * [Team Deliverables](https://github.com/kmac0443/SurvivalUnity/wiki/Team-Deliverables)
