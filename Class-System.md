@@ -7,8 +7,8 @@ Intelligence: mostly used for crafting checks
 Dexterity: sprint longer, lock-picking (if included in mechanics)  
 
 <b>C S I D - Class, starting advantage</b>  
-1 1 0 0 - Blacksmith, starts with weapon crafting knowledge  
-1 0 1 0 - Farmer, starts with farming tool crafting knowledge  
+1 1 0 0 - Blacksmith, starts with weapon crafting knowledge  (maybe 1 0 1 0)
+1 0 1 0 - Farmer, starts with farming tool crafting knowledge  (maybe 1 1 0 0)
 1 0 0 1 - Craftsman, starts with a general but spotty crafting knowledge  
 0 1 1 0 - Bailiff, starts with weapons  
 0 1 0 1 - Thief, starts with valuables  
@@ -16,7 +16,7 @@ Dexterity: sprint longer, lock-picking (if included in mechanics)
 
 I'm not married to the names of each class, but I tried to give each of them a flavor different from the rest. Some of them start with knowing how to craft certain things, and other were given starting equipment to balance it out. Obviously nothing is set in stone, but thought went into this and if anyone would like to change things a bunch we should talk about it.
 
-Possible Health Idea  
+Possible Health Idea 
 10 + Con + (0.5 x all other stats)  
 This way leveling up other stats won't leave characters in the dark HP-wise. But characters with high Constitution have a stay-alive advantage.
 
