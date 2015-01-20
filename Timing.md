@@ -11,4 +11,4 @@
 ##Other aspects affected by time
  - Character can choose to sleep anywhere at any time, but do not get to choose the length of time they sleep.  Location of sleep has effect on length and quality
  - Character can go without water for 72 hours without dying (although there should be adverse affects)
- - Character can go without food for 2 weeks without dying (but eating doesn't replenish hunger quickly)
+ - Character can go without food for 3 weeks without dying (but eating doesn't replenish hunger quickly)
