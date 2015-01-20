@@ -1,5 +1,4 @@
 * [Home](https://github.com/kmac0443/SurvivalUnity/wiki)
-* Getting Started
 * [Design](https://github.com/kmac0443/SurvivalUnity/wiki/Design)
     * [Attributes](https://github.com/kmac0443/SurvivalUnity/wiki/Attributes)
     * [Class Systems](https://github.com/kmac0443/SurvivalUnity/wiki/Class-System)
