@@ -6,12 +6,14 @@ At the beginning of the 1800's they started using slow sand filtration to filter
 #Food
 Living creatures have become scarce with the lack of plant life.  However they are still around.  There will be a multitude of ways which users will be able to collect food.  The following is a list of possible implementations:
 * Fishing
-* Hunting
-* Farming
+* Hunting/Trapping
+* Farming/Gathering
 * Scavenging/Plundering
 * Insects
 
 #Medicine
+ * From plants
+ * From stores
 
 #Building Materials
 The game will start with a simple crafting system.  The user will be able to find small resources that they might be able to make into tools.  These resources can also be used to repair weapons/tools.
@@ -20,10 +22,12 @@ The game will start with a simple crafting system.  The user will be able to fin
 The user will be able to find or make tools (depending on knowledge level).  Tools will degrade on use.
 
 #Knowledge
+ * Of specific crafting skills
 
 #Shelter/clothing
 
 #Fuel
+ * Wood/Coal
 
 #Trade
 Trade is an idea that we will implement later in the development of the game. 
