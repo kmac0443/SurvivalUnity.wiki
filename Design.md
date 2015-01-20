@@ -4,7 +4,7 @@
 
 ###[Attributes](https://github.com/kmac0443/SurvivalUnity/wiki/Attributes)
 
-###[Scripting](https://github.com/kmac0443/SurvivalUnity/wiki/Attributes)
+###[Scripting](https://github.com/kmac0443/SurvivalUnity/wiki/Scripting)
 
 ###Mechanics
 * 2D Environment Isometric
