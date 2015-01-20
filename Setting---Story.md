@@ -6,4 +6,4 @@ NPC: Randomized hostile or friendly. Command base NPC that will do actions.
 Plot: Generic Area, Generic Time period.
 
 # Story
-Character Backstory: (see Story).
+Character Back-story (dependent on the character you start as)
