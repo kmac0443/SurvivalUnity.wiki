@@ -1,4 +1,4 @@
-###[Setting_Story](https://github.com/kmac0443/SurvivalUnity/wiki/Setting---Story)
+###[Setting Story](https://github.com/kmac0443/SurvivalUnity/wiki/Setting---Story)
 
 ###[Class System](https://github.com/kmac0443/SurvivalUnity/wiki/Class-System)
 ###Mechanics
