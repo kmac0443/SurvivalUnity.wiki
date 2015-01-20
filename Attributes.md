@@ -1,8 +1,8 @@
 # Stats
-* constitution - stamina, sick
+* constitution - stamina, resilience (less affected by sickness)
 * strength - damage dealt / received
-* intelligence - crafting
-* dexterity - speed, lock-picking
+* intelligence - knowledge of crafting
+* dexterity - speed, lock-picking, ability to craft
 
 
 
