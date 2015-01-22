@@ -5,7 +5,7 @@ Catastrophic event: Volcanic eruption. Ash fallout (3-6 inches or feet).
 NPC: Randomized hostile or friendly. Command base NPC that will do actions.
 Plot: Generic Area, Generic Time period.
 
-Proposed setting: Germany or France.
+Proposed setting: Germany (this is my preferred location) or France.
 
 The Campi Flegrei supervolcano under Italy has exploded and is spewing ash into the atmosphere, blocking out most sunlight and raining ash (and initially fire) on all of Europe.
 
