@@ -20,6 +20,11 @@ The game will start with a simple crafting system.  The user will be able to fin
 
 #Tools/weapons
 The user will be able to find or make tools (depending on knowledge level).  Tools will degrade on use.
+* Sword
+* Hatchet
+* Hammer
+* Bow and Arrow
+* Rifle
 
 #Knowledge
  * Of specific crafting skills
