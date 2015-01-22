@@ -10,4 +10,17 @@ Proposed setting: Germany or France.
 The Campi Flegrei supervolcano under Italy has exploded and is spewing ash into the atmosphere, blocking out most sunlight and raining ash (and initially fire) on all of Europe.
 
 # Story
-Character Back-story (dependent on the character you start as)
+Character Back-stories (dependent on the character you start as)
+
+Blacksmith - 
+
+Farmer - 
+
+Craftsman - 
+
+Bailiff -
+
+Thief -
+
+Merchant - 
+
