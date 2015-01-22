@@ -4,6 +4,7 @@
     * [Class Systems](https://github.com/kmac0443/SurvivalUnity/wiki/Class-System)
     * [Scripting](https://github.com/kmac0443/SurvivalUnity/wiki/Scripting)
     * [Story/Setting](https://github.com/kmac0443/SurvivalUnity/wiki/Setting---Story)
+        * [Blacksmith - Back Story](https://github.com/kmac0443/SurvivalUnity/wiki/Blacksmith---Back-Story)
     * [Survival Methods](https://github.com/kmac0443/SurvivalUnity/wiki/Survival-Methods)
     * [Timing System](https://github.com/kmac0443/SurvivalUnity/wiki/Timing)
 * [The Team](https://github.com/kmac0443/SurvivalUnity/wiki/The-Team)
