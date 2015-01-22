@@ -25,6 +25,8 @@ The user will be able to find or make tools (depending on knowledge level).  Too
 * Hammer
 * Bow and Arrow
 * Rifle
+* Animal Trap
+* Fishing Pole/Net
 
 #Knowledge
  * Of specific crafting skills
