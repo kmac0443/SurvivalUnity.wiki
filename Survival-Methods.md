@@ -54,6 +54,7 @@ public class Item {
  * Of specific crafting skills
 
 #Shelter/clothing
+People have the possibility of finding shelters to use.  As of now they won't be able to make buildings.  
 
 #Fuel
  * Wood/Coal
