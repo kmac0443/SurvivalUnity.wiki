@@ -15,6 +15,7 @@ Living creatures have become scarce with the lack of plant life.  However they a
 #Medicine
  * From plants
  * From stores
+ * Affects meters
 
 #Building Materials
 The game will start with a simple crafting system.  The user will be able to find small resources that they might be able to make into tools.  These resources can also be used to repair weapons/tools.  We will have resource spots and will be infinite and location based.  Going to a forest and you will chop some stuff and get wood over a period of time.  
