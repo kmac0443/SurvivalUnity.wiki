@@ -25,6 +25,7 @@ The user will be able to find or make tools (depending on knowledge level).  Too
 * Hammer
 * Bow and Arrow
 * Rifle
+* Bullets
 * Animal Trap
 * Fishing Pole/Net
 
