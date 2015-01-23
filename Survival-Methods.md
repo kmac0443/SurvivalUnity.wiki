@@ -40,7 +40,7 @@ public class Item {
 
      public void OnUse() {}
 
-     public int getMAX_DURABILITY() {return this.MAX_DURABILITY;)
+     public int getMAX_DURABILITY() {return this.MAX_DURABILITY;}
      public void setMAX_DURABILITY(int newDur) {this.MAX_DURABILITY = newDur;}
      public int getDurability() {return this.durability;)
      public void setDurability(int newDur) {this.durability = newDur;}
