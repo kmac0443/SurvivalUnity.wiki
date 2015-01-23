@@ -42,9 +42,9 @@ public class Item {
 
      public int getMAX_DURABILITY() {return this.MAX_DURABILITY;}
      public void setMAX_DURABILITY(int newDur) {this.MAX_DURABILITY = newDur;}
-     public int getDurability() {return this.durability;)
+     public int getDurability() {return this.durability;}
      public void setDurability(int newDur) {this.durability = newDur;}
-     public void decreaseDurability() {this.durability--;)
+     public void decreaseDurability() {this.durability--;}
 }
 
 ```
