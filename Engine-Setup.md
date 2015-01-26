@@ -8,11 +8,12 @@ We will be using the Unity game engine for this game. These are initial proposal
 The order in which sprites are rendered is determined by the sprites' sorting layer and sorting order within the layer.
 
 In order from back to front, the following layers will be used:
+
 1. Background: images always behind the player
 
-2. Character: images that can be in front of or behind the character and the character itself
+1. Character: images that can be in front of or behind the character and the character itself
 
-3. Foreground: images always in front of the player
+1. Foreground: images always in front of the player
 
 Additional foreground or background layers can be added as needed. There will only be one character layer.
 
