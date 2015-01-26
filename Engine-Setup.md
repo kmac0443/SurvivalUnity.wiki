@@ -20,4 +20,4 @@ We may want the character to be able to walk in front of and behind the same spr
 The player character will always have a sorting order of 1000. Other objects can have orders 0–999. A script adds or subtracts 1000 to the other sprites' sorting orders based on their position in the y-axis relative to the player.
 
 ## Camera
-The camera will be oriented along the Z axis. 
+The camera will be oriented along the Z axis. A perspective view will be used, so the Z-axis may be used to scale sprites.
