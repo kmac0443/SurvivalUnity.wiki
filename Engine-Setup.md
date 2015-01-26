@@ -9,7 +9,9 @@ The order in which sprites are rendered is determined by the sprites' sorting la
 
 In order from back to front, the following layers will be used:
 1. Background: images always behind the player
+
 2. Character: images that can be in front of or behind the character and the character itself
+
 3. Foreground: images always in front of the player
 
 Additional foreground or background layers can be added as needed. There will only be one character layer.
