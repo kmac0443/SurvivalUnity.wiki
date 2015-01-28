@@ -14,6 +14,7 @@ Heinrich lives with his family in the city of Essen - an industrial city in Germ
 
 
 Heinrich is a large man, and very muscular from his hard labor smithing. He has a full beard and trimmed, but slightly ragged hair. His hair and beard are a dark brown color, almost black.
+
 ![Example Blacksmith](http://img.auctiva.com/imgdata/6/6/3/0/7/3/webimg/330884790_tp.jpg)
 
 ### Opening Cinematic:
