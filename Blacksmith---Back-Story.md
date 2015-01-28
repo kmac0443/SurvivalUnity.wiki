@@ -8,13 +8,16 @@ Heinrich is away from home when the eruption occurs. His ultimate goal during th
 
 Heinrich lives with his family in the city of Essen - an industrial city in Germany near the major river the Ruhr. He lives in the inner city, where he can be close to his customers. His forge is separate from his family’s living quarters. This is why he is separated from his family at the time of the eruption - he is at his workshop instead of his home. The city of Essen is mainly industrial, with crowded housing and many steel mills. The primary industry at the time is the Steel Industry. Essen is the home to the Krupp steel empire. The Krupp steel mills are the primary employers of the population of Essen, and are the main reason that the city of Essen formed.
 
+The city of Essen during the Industrial Revolution:
 ![Essen in the Industrial Revolution](http://upload.wikimedia.org/wikipedia/commons/1/1c/Essen_a54_v_Stadtpanorama-1890.jpg)
 
+Krupp Steel Mills:
 ![Krupp Steel Mills in the Industrial Revolution](http://www.marcreed.com/Uploads/MarcReedUploads/ImageUpload/krupp_1910_big.jpg)
 
 
 Heinrich is a large man, and very muscular from his hard labor smithing. He has a full beard and trimmed, but slightly ragged hair. His hair and beard are a dark brown color, almost black.
 
+An example of an Industrial Revolution era Blacksmith workshop:
 ![Example Blacksmith](http://img.auctiva.com/imgdata/6/6/3/0/7/3/webimg/330884790_tp.jpg)
 
 ### Opening Cinematic:
