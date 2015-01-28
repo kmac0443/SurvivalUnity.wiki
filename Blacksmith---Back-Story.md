@@ -11,3 +11,5 @@ Heinrich lives with his family in the city of Essen - an industrial city in Germ
 ![Essen in the Industrial Revolution](http://upload.wikimedia.org/wikipedia/commons/1/1c/Essen_a54_v_Stadtpanorama-1890.jpg)
 
 ![Krupp Steel Mills in the Industrial Revolution](http://www.marcreed.com/Uploads/MarcReedUploads/ImageUpload/krupp_1910_big.jpg)
+
+![Example Blacksmith](http://img.auctiva.com/imgdata/6/6/3/0/7/3/webimg/330884790_tp.jpg)
