@@ -1,8 +1,3 @@
-##Real Time
- - 2 minutes to an hour (32 minutes) -- long
- - 30 secs to an hour (8 minutes) -- shorter
- - Assuming you let your character sleep the normal 8 hours a day, the shortest time would let you live for 24 minutes without any food or water
-
 ##Action Based
  - Every action takes up a certain amount of time (can be listed in the confirmation of an action maybe?)
  - Every so many # of steps can also add to time
