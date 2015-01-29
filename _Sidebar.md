@@ -1,14 +1,14 @@
 * [Home](https://github.com/kmac0443/SurvivalUnity/wiki)
-* [Design](https://github.com/kmac0443/SurvivalUnity/wiki/Design)
-    * [Attributes](https://github.com/kmac0443/SurvivalUnity/wiki/Attributes)
-    * [Class Systems](https://github.com/kmac0443/SurvivalUnity/wiki/Class-System)
-    * [Meters](https://github.com/kmac0443/SurvivalUnity/wiki/Meters)
-    * [Scripting](https://github.com/kmac0443/SurvivalUnity/wiki/Scripting)
-    * [Story/Setting](https://github.com/kmac0443/SurvivalUnity/wiki/Setting---Story)
-        * [Blacksmith - Back Story](https://github.com/kmac0443/SurvivalUnity/wiki/Blacksmith---Back-Story)
-        * [Farmer - Back Story](https://github.com/kmac0443/SurvivalUnity/wiki/Farmer---Back-Story)
-    * [Survival Methods](https://github.com/kmac0443/SurvivalUnity/wiki/Survival-Methods)
-    * [Timing System](https://github.com/kmac0443/SurvivalUnity/wiki/Timing)
-    * [[Unity Engine Setup|Engine Setup]]
-* [The Team](https://github.com/kmac0443/SurvivalUnity/wiki/The-Team)
-* [Team Deliverables](https://github.com/kmac0443/SurvivalUnity/wiki/Team-Deliverables)
+* [[Design|Design]]
+  * [[Attributes|Attributes]]
+  * [[Class Systems|Class-System]]
+  * [[Meters|Meters]]
+  * [[Scripting|Scripting]]
+  * [[Story/Setting|Setting---Story]]
+    * [[Blacksmith - Back Story|Blacksmith - Back Story]]
+    * [[Farmer - Back Story|Farmer - Back Story]]
+  * [[Survival Methods|Survival Methods]]
+  * [[Timing System|Timing]]
+  * [[Unity Engine Setup|Engine Setup]]
+* [[The Team|The Team]]
+* [[Team Deliverables|Team Deliverables]]
