@@ -2,7 +2,7 @@
 * Cloth Filter
 * Fishing Pole
 * Berry/Medicine Pouch?
-* Anti-ash medicine
+* Mouth Filter
 * Canteen?
 * Hatchet
 * Shovel
