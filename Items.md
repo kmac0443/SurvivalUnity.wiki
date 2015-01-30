@@ -18,7 +18,7 @@ public class Item {
 |---|---|---|---|---|
 | Cloth Filter         | Rip clothes  | N/A | 
 | Fishing Pole         | Stick + String + Knife | N/A | 
-| Berry/Medicine Pouch |   | N/A |  
+| Berry/Medicine Pouch | Clothes + String | N/A |  
 | Mouth Filter         |   | N/A |  
 | Canteen              |   | N/A |  
 | Sticks               | Scavenge from Forest | N/A |
