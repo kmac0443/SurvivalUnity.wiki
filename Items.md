@@ -19,7 +19,7 @@ public class Item {
 | Cloth Filter         | Rip clothes  | N/A | 
 | Fishing Pole         | Stick + String + Knife | N/A | 
 | Berry/Medicine Pouch | Clothes + String | N/A |  
-| Mouth Filter         |   | N/A |  
+| Mouth Filter         | Cloth Filter + String | N/A |  
 | Canteen              |   | N/A |  
 | Sticks               | Scavenge from Forest | N/A |
 | Logs                 | Scavenge from Forest with Hatchet | 5 |
