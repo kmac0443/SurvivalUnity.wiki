@@ -3,12 +3,9 @@ The user will be able to find or make tools (depending on knowledge level). Tool
 Random Psuedo-Code (I'm not even sure if unity works this way):
 ```C#
 public class Item {
+     // These variables are set by Unity
      public int MAX_DURABILITY;
-     public int durability;
-     
-     Item(int MAX_DURABILITY) {
-          this.MAX_DURABILITY = MAX_DURABILITY;
-     }
+     public int durability;     
 
      public void OnUse() {}
 
