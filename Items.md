@@ -14,7 +14,7 @@ public class Item {
 
 ```
 #Minimal Items
-| Items | Acquisition | Attack Range |
+| Items | Acquisition | Attack Rank |
 |---|---|---|---|---|
 | Cloth Filter         |   | N/A | 
 | Fishing Pole         |   | N/A | 
