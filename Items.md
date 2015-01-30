@@ -1,12 +1,12 @@
 #Minimal Items
 * Cloth Filter
-* Shovel
 * Fishing Pole
 * Berry/Medicine Pouch?
-* Pickax
 * Anti-ash medicine
 * Canteen?
 * Hatchet
+* Shovel
+* Pickax
 
 #Additional Features
 * Bow and Arrow
