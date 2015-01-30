@@ -20,13 +20,13 @@ public class Item {
 | Fishing Pole         | Stick + String + Knife | N/A | 
 | Berry/Medicine Pouch | Clothes + String | N/A |  
 | Mouth Filter         | Cloth Filter + String | N/A |  
-| Canteen              |   | N/A |  
+| Canteen              | Find  | N/A |  
 | Sticks               | Scavenge from Forest | N/A |
 | Logs                 | Scavenge from Forest with Hatchet | 5 |
-| Hatchet              |   | 2 |  
-| Shovel               |   | 3 |  
-| Pickax               |   | 2 | 
-| Knife                |   | 1 |  
+| Hatchet              | Find  | 2 |  
+| Shovel               | Find  | 3 |  
+| Pickax               | Find  | 2 | 
+| Knife                | Start With  | 1 |  
 
 #Additional Features
 * Bow and Arrow
