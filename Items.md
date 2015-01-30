@@ -22,9 +22,9 @@ public class Item {
 | Mouth Filter         |   | N/A |  
 | Canteen              |   | N/A |  
 | Hatchet              |   | 2 |  
-| Shovel               |   | 1 |  
+| Shovel               |   | 3 |  
 | Pickax               |   | 2 | 
-| Knife                |   | 3  |  
+| Knife                |   | 1 |  
 
 #Additional Features
 * Bow and Arrow
