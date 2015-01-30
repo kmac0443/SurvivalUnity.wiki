@@ -14,14 +14,17 @@ public class Item {
 
 ```
 #Minimal Items
-* Cloth Filter
-* Fishing Pole
-* Berry/Medicine Pouch?
-* Mouth Filter
-* Canteen?
-* Hatchet
-* Shovel
-* Pickax
+| Items | Acquisition | Attack Dmg |
+|---|---|---|---|---|
+| Cloth Filter         |   | N/A | 
+| Fishing Pole         |   | N/A | 
+| Berry/Medicine Pouch |   | N/A |  
+| Mouth Filter         |   | N/A |  
+| Canteen              |   | N/A |  
+| Hatchet              |   | 2 |  
+| Shovel               |   | 1 |  
+| Pickax               |   | 2 | 
+| Knife                |   | 3  |  
 
 #Additional Features
 * Bow and Arrow
