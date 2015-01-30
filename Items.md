@@ -17,12 +17,12 @@ public class Item {
 | Items | Acquisition | Attack Rank |
 |---|---|---|---|---|
 | Cloth Filter         |   | N/A | 
-| Fishing Pole         |   | N/A | 
+| Fishing Pole         | Stick + String + Stone | N/A | 
 | Berry/Medicine Pouch |   | N/A |  
 | Mouth Filter         |   | N/A |  
 | Canteen              |   | N/A |  
-| Sticks               |   | N/A |
-| Logs                 |   | 5 |
+| Sticks               | Scavenge from Forest | N/A |
+| Logs                 | Scavenge from Forest with Hatchet | 5 |
 | Hatchet              |   | 2 |  
 | Shovel               |   | 3 |  
 | Pickax               |   | 2 | 
