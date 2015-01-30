@@ -10,6 +10,7 @@ Additional Features:
 
 #Food
 Living creatures have become scarce with the lack of plant life.  However they are still around.  There will be a multitude of ways which users will be able to collect food.  The following is a list of possible implementations:
+
 Minimal Viable Products:
 * Fishing
 * Scavenging/Plundering
