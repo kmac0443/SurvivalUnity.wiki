@@ -16,8 +16,8 @@ public class Item {
 #Minimal Items
 | Items | Acquisition | Attack Rank |
 |---|---|---|---|---|
-| Cloth Filter         |   | N/A | 
-| Fishing Pole         | Stick + String + Stone | N/A | 
+| Cloth Filter         | Rip clothes  | N/A | 
+| Fishing Pole         | Stick + String + Knife | N/A | 
 | Berry/Medicine Pouch |   | N/A |  
 | Mouth Filter         |   | N/A |  
 | Canteen              |   | N/A |  
