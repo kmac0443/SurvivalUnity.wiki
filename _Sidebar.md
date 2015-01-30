@@ -3,6 +3,7 @@
   * [[Attributes|Attributes]]
   * [[Class Systems|Class-System]]
   * [[Meters|Meters]]
+  * [[Items|Items]]
   * [[Inventory|Inventory]]
   * [[Story/Setting|Setting---Story]]
     * [[Blacksmith|Blacksmith - Back Story]]
