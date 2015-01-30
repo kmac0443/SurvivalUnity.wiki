@@ -21,6 +21,8 @@ public class Item {
 | Berry/Medicine Pouch |   | N/A |  
 | Mouth Filter         |   | N/A |  
 | Canteen              |   | N/A |  
+| Sticks               |   | N/A |
+| Logs                 |   | 5 |
 | Hatchet              |   | 2 |  
 | Shovel               |   | 3 |  
 | Pickax               |   | 2 | 
