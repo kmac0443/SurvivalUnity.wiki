@@ -1,3 +1,5 @@
+The user will be able to find or make tools (depending on knowledge level). Tools will degrade on use.
+
 #Minimal Items
 * Cloth Filter
 * Fishing Pole
