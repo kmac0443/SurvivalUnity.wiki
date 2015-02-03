@@ -9,6 +9,9 @@ public class Inventory{
 
      public void takeItem() {}
      public void removeItem() {}
+     public void use() {}
+     public void equip() {}
+     public void move() {}
 }
 
 ```
