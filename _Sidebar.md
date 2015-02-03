@@ -9,6 +9,7 @@
     * [[Blacksmith|Blacksmith - Back Story]]
     * [[Farmer|Farmer - Back Story]]
 * [[Scripting|Scripting]]
+  * [[Scripts|Scripts]]
   * [[Survival Methods|Survival Methods]]
   * [[Timing System|Timing]]
   * [[Unity Engine Setup|Engine Setup]]
