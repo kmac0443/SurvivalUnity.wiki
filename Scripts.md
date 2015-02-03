@@ -1,4 +1,18 @@
 ###Interfaces
+
+```C#
+public class Inventory{
+     // These variables are set by Unity
+     public capacity;   
+     public itemList;
+     public currentItem;
+
+     public void takeItem() {}
+     public void removeItem() {}
+}
+
+```
+
 ```C#
 public class Item {
      // These variables are set by Unity
@@ -21,17 +35,6 @@ public class Person {
 
      public void onUpdate() {}
      public void onTime() {}
-}
-
-```
-
-```C#
-public class Inventory{
-     // These variables are set by Unity
-     public capacity;   
-
-     public void takeItem() {}
-     public void removeItem() {}
 }
 
 ```
