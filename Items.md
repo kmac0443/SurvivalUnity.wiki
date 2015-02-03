@@ -5,7 +5,8 @@ Random Psuedo-Code (I'm not even sure if unity works this way):
 public class Item {
      // These variables are set by Unity
      public int MAX_DURABILITY;
-     public int durability;     
+     public int durability;   
+     public int size;
 
      public void OnUse() {}
 
