@@ -56,3 +56,11 @@ public class Player: Person{
 }
 
 ```
+
+```C#
+public class NPC: Person{
+     // These variables are set by Unity
+     public list sayings;
+}
+
+```
