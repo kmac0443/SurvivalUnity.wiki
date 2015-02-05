@@ -43,7 +43,7 @@ public class Person {
 ```
 
 ```C#
-public class Person: Player{
+public class Player: Person{
      // These variables are set by Unity
      public MAX_THIRST;
      public MAX_HUNGER;
