@@ -1,7 +1,7 @@
 ###Interfaces
 
 ```C#
-public class Inventory{
+public class Storage{
      // These variables are set by Unity
      public capacity;   
      public itemList;
@@ -9,9 +9,16 @@ public class Inventory{
 
      public void takeItem() {}
      public void removeItem() {}
+     public void move() {}
+}
+
+```
+```C#
+public class Inventory: Storage{
+     // These variables are set by Unity
+
      public void use() {}
      public void equip() {}
-     public void move() {}
 }
 
 ```
