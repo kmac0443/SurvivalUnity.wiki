@@ -73,7 +73,7 @@ public class NPC: Person{
 ```
 
 ```C#
-public class PlayerClass {
+public class PlayerAttributes {
      // These variables are set by Unity
      public constitution;
      public dexterity;
