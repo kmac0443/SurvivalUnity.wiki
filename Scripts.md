@@ -58,6 +58,7 @@ public class Player: Person{
      public hunger;
      public stamina;
      public toxicity;
+     public PlayerClass myClass;
      
 }
 
