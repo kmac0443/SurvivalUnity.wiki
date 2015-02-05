@@ -41,3 +41,18 @@ public class Person {
 }
 
 ```
+
+```C#
+public class Person extends Player{
+     // These variables are set by Unity
+     public MAX_THIRST;
+     public MAX_HUNGER;
+     public MAX_STAMINA;
+     public thirst;
+     public hunger;
+     public stamina;
+     public toxicity;
+     
+}
+
+```
