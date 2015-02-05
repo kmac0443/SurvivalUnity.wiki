@@ -70,3 +70,14 @@ public class NPC: Person{
 }
 
 ```
+
+```C#
+public class PlayerCLass {
+     // These variables are set by Unity
+     public constitution;
+     public dexterity;
+     public intelligence
+     public strength;
+}
+
+```
