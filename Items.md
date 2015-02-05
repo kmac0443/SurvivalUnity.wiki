@@ -2,18 +2,6 @@ The user will be able to find or make tools (depending on knowledge level). Tool
 
 Random Psuedo-Code (I'm not even sure if unity works this way):
 ```C#
-public class Item {
-     // These variables are set by Unity
-     public int MAX_DURABILITY;
-     public int durability;   
-     public int size;
-
-     public void OnUse() {}
-
-     public void decreaseDurability() {this.durability--;}
-}
-
-```
 #Minimal Items
 | Items | Acquisition | Attack Rank |
 |---|---|---|---|---|
