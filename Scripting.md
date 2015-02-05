@@ -1,6 +1,16 @@
-### Trello:
+### Style
 
-... insert link to Trello board here... 
+// {} are on new lines
+void TrueReligion()
+{
+    //...
+}
+
+// Exception is only for one line get / set.
+public int MaxCapacity
+{
+get { return this.maxCapacity; }
+set { this.maxCapacity = value; }
 
 ### Areas Needed:
 
