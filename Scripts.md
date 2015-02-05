@@ -9,7 +9,7 @@ public class Storage{
 
      public void takeItem() {}
      public void removeItem() {}
-     public void move() {}
+     public void moveItem() {}
 }
 
 ```
@@ -73,7 +73,7 @@ public class NPC: Person{
 ```
 
 ```C#
-public class PlayerCLass {
+public class PlayerClass {
      // These variables are set by Unity
      public constitution;
      public dexterity;
