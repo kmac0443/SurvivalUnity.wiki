@@ -1,7 +1,8 @@
 ###Interfaces
 
 ```C#
-public class Storage{
+public class Storage
+{
      // These variables are set by Unity
      public capacity;   
      public itemList;
@@ -23,7 +24,8 @@ public class Inventory: Storage{
 ```
 
 ```C#
-public class Item {
+public class Item 
+{
      // These variables are set by Unity
      public int MAX_DURABILITY;
      public int durability;   
@@ -36,7 +38,8 @@ public class Item {
 ```
 
 ```C#
-public class Person {
+public class Person 
+{
      // These variables are set by Unity
      public MAX_HEALTH;
      public currentHealth;
@@ -49,7 +52,8 @@ public class Person {
 ```
 
 ```C#
-public class Player: Person{
+public class Player: Person
+{
      // These variables are set by Unity
      public MAX_THIRST;
      public MAX_HUNGER;
@@ -65,7 +69,8 @@ public class Player: Person{
 ```
 
 ```C#
-public class NPC: Person{
+public class NPC: Person
+{
      // These variables are set by Unity
      public list sayings;
 }
@@ -73,7 +78,8 @@ public class NPC: Person{
 ```
 
 ```C#
-public class PlayerAttributes {
+public class PlayerAttributes 
+{
      // These variables are set by Unity
      public constitution;
      public dexterity;
