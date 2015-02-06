@@ -15,7 +15,8 @@ public class Storage
 
 ```
 ```C#
-public class Inventory: Storage{
+public class Inventory: Storage
+{
      // These variables are set by Unity
      public void use() {}
      public void equip() {}
