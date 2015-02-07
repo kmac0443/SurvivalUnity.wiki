@@ -8,6 +8,7 @@
   * [[Story/Setting|Setting---Story]]
     * [[Blacksmith|Blacksmith - Back Story]]
     * [[Farmer|Farmer - Back Story]]
+    * [[Essen City Layout|Essen City Layout]]
 * [[Scripting|Scripting]]
   * [[Scripts|Scripts]]
   * [[Survival Methods|Survival Methods]]
