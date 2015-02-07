@@ -23,4 +23,36 @@ We may want the character to be able to walk in front of and behind the same spr
 The player character will always have a sorting order of 1000. Other objects can have orders 0–999. A script adds or subtracts 1000 to the other sprites' sorting orders based on their position in the y-axis relative to the player.
 
 ## Camera
-The camera will be oriented along the Z axis. A perspective view will be used, so the Z-axis may be used to scale sprites.
+The camera will be oriented along the Z axis. An isometric.
+
+## Persistence of objects
+### In-game persistence
+Singleton objects should be used for global objects (game state, inventory, player info, etc). The call DontDestroyOnLoad(Instance) is necessary, otherwise the object will be deleted between calls.
+
+This is one way to create a singleton:
+```C#
+using UnityEngine;
+using System.Collections;
+
+public class GameState : MonoBehaviour {
+	private GameState() {}
+	private static GameState instance = null;
+
+	public int objCount;
+
+	public static GameState Instance {
+		get {
+			if (instance == null) {
+				instance = new GameObject("GameState").AddComponent<GameState>();
+				DontDestroyOnLoad(instance);
+			}
+			return instance;
+		}
+	}
+
+	public void gotObject() {
+		objCount++;
+		print(objCount);
+	}
+}
+```
