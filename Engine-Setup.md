@@ -27,32 +27,40 @@ The camera will be oriented along the Z axis. An isometric.
 
 ## Persistence of objects
 ### In-game persistence
-Singleton objects should be used for global objects (game state, inventory, player info, etc). The call DontDestroyOnLoad(Instance) is necessary, otherwise the object will be deleted between calls.
+Singleton objects should be used for global objects (game state, inventory, player info, etc). If the object is a Unity GameObject (inherits from MonoBehavior), the call DontDestroyOnLoad(Instance) is necessary, otherwise the object will be deleted when scenes change.
 
-This is one way to create a singleton:
+Non-Unity objects created like this will persist between scenes:
 ```C#
-using UnityEngine;
-using System.Collections;
-
-public class GameState : MonoBehaviour {
+public class GameState {
 	private GameState() {}
+
 	private static GameState instance = null;
 
-	public int objCount;
+	public static GameState Instance {
+		get {
+			if (instance == null) {
+				instance = new GameState();
+			}
+			return instance;
+		}
+	}
+}
+```
+
+Unity GameObject singletons should be created like this:
+```C#
+public class GameState : MonoBehaviour {
+	private GameState() {}
+
+	private static GameState instance = null;
 
 	public static GameState Instance {
 		get {
 			if (instance == null) {
 				instance = new GameObject("GameState").AddComponent<GameState>();
-				DontDestroyOnLoad(instance);
+				DontDestroyOnLoad(Instance);
 			}
 			return instance;
 		}
 	}
-
-	public void gotObject() {
-		objCount++;
-		print(objCount);
-	}
 }
-```
