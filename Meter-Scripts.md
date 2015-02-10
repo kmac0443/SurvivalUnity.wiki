@@ -4,7 +4,11 @@ public class IMeter
      // These variables are set by Unity
      public max;
 
+     // can be onHalfHour, etc 
+     // abstract function for handling time change
      public void onHour();
+
+     // general function for changing meter value
      public void change(int amount);
 }
 
@@ -22,9 +26,17 @@ public class HealthMeter
      //   Water
 
      public void onHour();
+
+     // changes HP value in damage dictionary
      public void change(int amount);
-     public void onChange(); // handles the change in damage overall
+
+     // handles the change damage effect (to the meter)
+     public void onChange();
+
+     // uses string for damage type to get value
      public int getDamageFor(string damageType);
+
+     // uses string for specific change,
      public void change(int amount, string damageType);
 }
 
@@ -35,9 +47,12 @@ public class StaminaMeter
 {
      // These variables are set by Unity
      public int current;
+     public int TIME_DEGRADE;
 
      public void onHour();
-     public void change(int amount); // exhaustion when current <= 0
+
+     // exhaustion when current <= 0
+     public void change(int amount);
 }
 
 ```
@@ -50,7 +65,9 @@ public class FoodMeter
      public const int TIME_DEGRADE;
 
      public void onHour();
-     public void change(int amount); // if amount reaches zero, character.destroy() 
+
+     // if current reaches 0, character.destroy()
+     public void change(int amount);
 }
 
 ```
@@ -63,7 +80,9 @@ public class WaterMeter
      public const int TIME_DEGRADE;
 
      public void onHour();
-     public void change(int amount); // if amount reaches zero, character.destroy() 
+
+     // if current reaches zero, character.destroy() 
+     public void change(int amount);
 }
 
 ```
