@@ -10,6 +10,15 @@ interface IUnity
 ```
 
 ```C#
+public interface IDamageAffecting
+{
+    int OutgoingDamage();
+    int DamageResistance();
+}
+````
+
+###Model Objects
+```C#
 public class Person : IUnity
 {
     public Person()
@@ -59,13 +68,7 @@ public class Inventory : StorageContainer
 }
 ```
 
-```C#
-public interface IDamageAffecting
-{
-    int OutgoingDamage();
-    int DamageResistance();
-}
-````
+
 
 ```C#
 public class Item : IDamageAffecting
