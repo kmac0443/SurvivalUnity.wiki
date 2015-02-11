@@ -1,15 +1,16 @@
 ###Interfaces
 
 ```C#
-interface Unity
+interface IUnity
 {
+    //If you need the Model to acknowledge that Unity even exists. put it here.
     void OnUpdate();
     void OnTime();
 }
 ```
 
 ```C#
-public class Person : Unity
+public class Person : IUnity
 {
     public Person()
     public AddItem()
@@ -59,7 +60,15 @@ public class Inventory : StorageContainer
 ```
 
 ```C#
-public class Item 
+public interface IDamageAffecting
+{
+    int OutgoingDamage();
+    int DamageResistance();
+}
+````
+
+```C#
+public class Item : IDamageAffecting
 {
     public Guid ID;
     public int Girth;   
@@ -74,14 +83,27 @@ public class Item
 ```
 
 ```C#
-public class AttributeManager
+public class AttributeManager : IDamageAffecting
 {
     public int Constitution;
     public int Strenght;
     public int Intelligence;
     public int Dexterity;
-    public int OutgoingDamage();
-    public int DamageResistance();
     public string Info();
 }
 ```
+
+```C#
+public class SkillManager : IDamageAffecting
+{
+    //This may get scrapped.
+    public string Info();
+}
+```
+
+```C#
+public class Skill : IDamageAffecting
+{
+    //This may get scrapped.
+    public Guid ID;
+}
