@@ -1,91 +1,87 @@
 ###Interfaces
 
 ```C#
-public class Storage
+interface Unity
 {
-     // These variables are set by Unity
-     public capacity;   
-     public itemList;
-     public currentItem;
-
-     public void takeItem() {}
-     public void removeItem() {}
-     public void moveItem() {}
+    void OnUpdate();
+    void OnTime();
 }
-
 ```
-```C#
-public class Inventory: Storage
-{
-     // These variables are set by Unity
-     public void use() {}
-     public void equip() {}
-}
 
+```C#
+public class Person : Unity
+{
+    public Person()
+    public AddItem()
+    public RemoveItem()
+    public DealDamage()
+    public ReceiveDamage()
+}
+```
+
+```C#
+public class NPC : Person
+{
+    ...
+}
+```
+
+```C#
+public class Player : Person
+{
+    ...
+}
+```
+
+```C#
+public class StorageContainer
+{
+    public int MaxCapacity;
+    public int Capacity;
+    public List<Item> Items;
+    public bool AddItem(Item item)
+    public bool RemoveItem(Item item)
+    public virtual string Info()
+}
+```
+
+```C#
+public class Inventory : StorageContainer
+{
+    ...
+    public List<Item> Equipment;
+    public bool EquipItem(Item item)
+    public bool UnEquipItem(Item item)
+    public int OutgoingDamage()
+    public int DamageResistance()
+    public override string Info()
+}
 ```
 
 ```C#
 public class Item 
 {
-     // These variables are set by Unity
-     public int MAX_DURABILITY;
-     public int durability;   
-     public int size;
-
-     public void OnUse() {}
-     public void decreaseDurability() {this.durability--;}
+    public Guid ID;
+    public int Girth;   
+    public string Label;
+    public int Durability;
+    public int Equip;
+    public int Damage;
+    public int Resistance;
+    public string Info()
+    public void OnUse()
 }
-
 ```
 
 ```C#
-public class Person 
+public class AttributeManager
 {
-     // These variables are set by Unity
-     public MAX_HEALTH;
-     public currentHealth;
-     public Inventory inventory;   
-
-     public void onUpdate() {}
-     public void onTime() {}
+    public int Constitution;
+    public int Strenght;
+    public int Intelligence;
+    public int Dexterity;
+    public int OutgoingDamage();
+    public int DamageResistance();
+    public string Info();
 }
-
-```
-
-```C#
-public class Player: Person
-{
-     // These variables are set by Unity
-     public MAX_THIRST;
-     public MAX_HUNGER;
-     public MAX_STAMINA;
-     public thirst;
-     public hunger;
-     public stamina;
-     public toxicity;
-     public PlayerClass myClass;
-     
-}
-
-```
-
-```C#
-public class NPC: Person
-{
-     // These variables are set by Unity
-     public list sayings;
-}
-
-```
-
-```C#
-public class PlayerAttributes 
-{
-     // These variables are set by Unity
-     public constitution;
-     public dexterity;
-     public intelligence
-     public strength;
-}
-
 ```
