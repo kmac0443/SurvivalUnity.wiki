@@ -15,5 +15,6 @@
   * [[Survival Methods|Survival Methods]]
   * [[Timing System|Timing]]
   * [[Unity Engine Setup|Engine Setup]]
+* [[Model|Model]]
 * [[The Team|The Team]]
 * [[Team Deliverables|Team Deliverables]]
