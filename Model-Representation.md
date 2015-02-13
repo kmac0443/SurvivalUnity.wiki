@@ -123,6 +123,11 @@ public class ResourceObject
     public Guid ID;
     public StorageContainer resources;
     public Item onGather();
+
+    public override bool AddItem(Item item)
+    {
+        return false;
+    }
 }
 ```
 ###Meters
