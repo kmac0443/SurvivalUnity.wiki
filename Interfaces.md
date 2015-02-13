@@ -35,6 +35,7 @@ public class NPC : Person
     ...
     public string Speak();
     public List<String> getDialogue();
+    public void setDialogue(List<string> phrases)
 }
 ```
 
