@@ -33,6 +33,8 @@ public class Person : IUnity
 public class NPC : Person
 {
     ...
+    public string Speak();
+    public List<String> getDialogue();
 }
 ```
 
