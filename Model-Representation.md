@@ -124,10 +124,6 @@ public class ResourceObject
     public StorageContainer resources;
     public Item onGather();
 
-    public override bool AddItem(Item item)
-    {
-        return false;
-    }
 }
 ```
 ###Meters
