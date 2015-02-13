@@ -10,7 +10,7 @@
     * [[Farmer|Farmer - Back Story]]
     * [[Essen City Layout|Essen City Layout]]
 * [[Scripting|Scripting Unity]]
-  * [[Model|Model]]
+  * [[Model|Model Representation]]
     * [[Interfaces|Interfaces]]
   * [[UnityScripts|Scripts]]
     * [[Meters|Meter-Scripts]]
