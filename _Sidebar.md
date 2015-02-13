@@ -12,10 +12,9 @@
 * [[Scripting|Scripting Unity]]
   * [[Model|Model Representation]]
   * [[UnityScripts|Scripts]]
-    * [[Meters|Meter-Scripts]]
-  * [[Survival Methods|Survival Methods]]
-  * [[Timing System|Timing]]
-  * [[Unity Engine Setup|Engine Setup]]
+* [[Survival Methods|Survival Methods]]
+* [[Timing System|Timing]]
+* [[Unity Engine Setup|Engine Setup]]
 
 * [[The Team|The Team]]
 * [[Team Deliverables|Team Deliverables]]
