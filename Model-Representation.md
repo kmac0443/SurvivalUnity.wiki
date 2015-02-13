@@ -115,6 +115,16 @@ public class Skill : IDamageAffecting
     public Guid ID;
 }
 ```
+
+```C#
+public class ResourceObject
+{
+    //This may get scrapped.
+    public Guid ID;
+    public StorageContainer resources;
+    public Item onGather();
+}
+```
 ###Meters
 ```C#
 public class IMeter
