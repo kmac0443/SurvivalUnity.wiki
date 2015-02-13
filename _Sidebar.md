@@ -11,7 +11,6 @@
     * [[Essen City Layout|Essen City Layout]]
 * [[Scripting|Scripting Unity]]
   * [[Model|Model Representation]]
-    * [[Interfaces|Interfaces]]
   * [[UnityScripts|Scripts]]
     * [[Meters|Meter-Scripts]]
   * [[Survival Methods|Survival Methods]]
