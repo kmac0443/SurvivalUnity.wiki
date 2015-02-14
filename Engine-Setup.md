@@ -22,13 +22,15 @@ We may want the character to be able to walk in front of and behind the same spr
 
 The player character will always have a sorting order of 1000. Other objects can have orders 0–999. A script adds or subtracts 1000 to the other sprites' sorting orders based on their position in the y-axis relative to the player.
 
-### Sprite Tiling
+### Sprite tiling
 Ground tiles will be 1 Unity unit squares. All tiles will align to the 1x1 Unity unit grid. Hold the control key while placing tiles to align them to 1 Unity unit. Tiles should be reset to the grid before moving or duplicated from an existing grid-aligned tile to ensure alignment.
 
 The sprites used for tiles must have their pixels per unit set appropriately.
 
+Prefabs should be used for each type of tile. This way, an entire type of tile can be changed in one shot.
+
 ## Camera
-The camera will be oriented along the Z axis. An isometric.
+The camera will be oriented along the Z axis. An orthographic project will be used (this is subject to change, though).
 
 ## Persistence of objects
 ### In-game persistence
