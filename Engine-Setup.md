@@ -22,6 +22,8 @@ We may want the character to be able to walk in front of and behind the same spr
 
 The player character will always have a sorting order of 1000. Other objects can have orders 0–999. A script adds or subtracts 1000 to the other sprites' sorting orders based on their position in the y-axis relative to the player.
 
+### Sprite Tiling
+
 ## Camera
 The camera will be oriented along the Z axis. An isometric.
 
@@ -64,3 +66,6 @@ public class GameState : MonoBehaviour {
 		}
 	}
 }
+```
+### Saving games :floppy_disk:
+The Unity Serializer plugin will be used to save games between sessions. See http://whydoidoit.com/unityserializer/.
