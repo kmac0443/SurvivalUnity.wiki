@@ -215,3 +215,22 @@ public class WaterMeter
 }
 
 ```
+
+```C#
+public class Mineable
+{
+    public Mineable();
+    public StorageContainer Items;
+    public int EffortRequired;
+    public int Active;
+    public Item Mine();
+}
+```
+
+```C#
+public class Building
+{
+    public Building();
+    public StorageContainer Storage;
+}
+```
