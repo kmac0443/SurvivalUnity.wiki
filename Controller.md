@@ -6,6 +6,15 @@ These controllers receive calls from Unity (clicks, keys, etc) and react by maki
 ####Scene Model Controller
  Handles character collision with scene borders (changing scenes or outer boundaries).
 
+```C#
+class SceneModelController
+{
+    SceneModel model;
+
+    void OnCollisionWithBorder(Scene, Transform);
+}
+```
+
 ####Character Controller
 Handles character Model changes including inventory and meters
 
