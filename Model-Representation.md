@@ -119,11 +119,11 @@ public class Skill : IDamageAffecting
 ```C#
 public class ResourceObject
 {
-    //This may get scrapped.
-    public Guid ID;
-    public StorageContainer resources;
+    public StorageContainer Resources;
+    public int StaminaRequired;
+    public int TimeRequired;
+    public bool Active;
     public Item onGather();
-
 }
 ```
 ###Meters
@@ -214,17 +214,6 @@ public class WaterMeter
      public void change(int amount);
 }
 
-```
-
-```C#
-public class Mineable
-{
-    public Mineable();
-    public StorageContainer Items;
-    public int EffortRequired;
-    public int Active;
-    public Item Mine();
-}
 ```
 
 ```C#
