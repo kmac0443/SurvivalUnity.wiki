@@ -1,7 +1,7 @@
 #Controller API
 
 ##Data Controllers
-These controllers receive calls from Unity (clicks, keys, etc) and react by making necessary changes to the Model.
+These controllers receive calls from Unity (clicks, keys, etc) and react by making necessary changes to the Model.  Together, these classes should contain access to all Models.
 
 ####Scene Model Controller
  Handles character collision with scene borders (changing scenes or outer boundaries).
