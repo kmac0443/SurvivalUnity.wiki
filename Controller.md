@@ -3,7 +3,7 @@
 ##Data Controllers
 These controllers receive calls from Unity (clicks, keys, etc) and react by making necessary changes to the Model.  Together, these classes should contain access to all Models.
 
-####DataManagementController
+####Data Management Controller
 
 ```C#
 class DataManagementController
@@ -61,6 +61,7 @@ class TimeManagementController
     
     // Calls OnHour() for all listeners
     void OnHour();
+    void AddTime(double);
 }
 ```
 
