@@ -3,6 +3,16 @@
 ##Data Controllers
 These controllers receive calls from Unity (clicks, keys, etc) and react by making necessary changes to the Model.  Together, these classes should contain access to all Models.
 
+####DataManagementController
+
+```C#
+class DataManagementController
+{
+    CharacterController character;
+    TimeController time;
+}
+```
+
 ####Scene Model Controller
  Handles character collision with scene borders (changing scenes or outer boundaries).
 
@@ -18,6 +28,21 @@ class SceneModelController
 
 ####Character Controller
 Handles character Model changes including inventory and meters
+
+```C#
+class CharacterController
+{
+    CharacterModel model;
+
+    // Passes these actions on to model
+    void OnHour();
+    void TakeDamage();
+    double getDamage();
+    
+    void UseItem(); // tells InventoryController to use an item
+    bool HasOnHand(Item); // checks for a specific Item in hand
+}
+```
 
 ####Time Controller
 Handles changes in time and has a list of ITimeAffected Controllers to call every hour
@@ -51,6 +76,9 @@ class InteractionController
 ```
 
 ####NPC Controller
+Handles interaction between character and NPCs
+
+####Inventory Controller
 Handles interaction between character and NPCs
 
 ##View Controllers
