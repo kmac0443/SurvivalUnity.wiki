@@ -22,8 +22,33 @@ Handles character Model changes including inventory and meters
 ####Time Controller
 Handles changes in time and has a list of ITimeAffected Controllers to call every hour
 
+```C#
+class TimeManagementController
+{
+    // These include Character Controller
+    List<ITimeAffected> listeners; 
+    
+    // This value will change depending as the character moves or acts
+    double time;  
+
+    // value when the above variable "time" incurs the OnHour function 
+    double const TIME_PER_HOUR;
+    
+    // Calls OnHour() for all listeners
+    void OnHour();
+}
+```
+
 ####Interaction Controller
 Handles 'E' key press calls by checking area (colliders) for Interactable Environments (storage, trees, water, etc).
+
+```C#
+class InteractionController
+{    
+    // Checks for colliders in Transform area to interact with
+    void OnEKey(Transform);
+}
+```
 
 ####NPC Controller
 Handles interaction between character and NPCs
