@@ -11,7 +11,8 @@ class SceneModelController
 {
     SceneModel model;
 
-    void OnCollisionWithBorder(Scene, Transform);
+    // Loads new Scene into model based on location when hitting collider
+    void OnCollisionWithBorder(Transform);
 }
 ```
 
