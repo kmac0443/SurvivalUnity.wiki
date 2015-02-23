@@ -85,6 +85,8 @@ Handles interaction between character and NPCs
 ##View Controllers
 These controllers listen for changes in the Model and react by informing Unity of necessary changes to the View.
 
+https://www.lucidchart.com/publicSegments/view/54eb8e87-7e14-4d81-a949-18ed0a009bd7
+
 ####Character Movement Controller
 Handles changes to character position
 
