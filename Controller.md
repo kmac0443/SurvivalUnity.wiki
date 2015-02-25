@@ -21,8 +21,9 @@ class SceneModelController
 {
     SceneModel model;
 
-    // Loads new Scene into model based on location when hitting collider
-    void OnCollisionWithBorder(Transform);
+    // Unity will send the scene to the controller so appropriate scene information can
+    //   can be loaded into the model
+    void ChangeScene(Scene);
 }
 ```
 
@@ -72,7 +73,7 @@ Handles 'E' key press calls by checking area (colliders) for Interactable Enviro
 class InteractionController
 {    
     // Checks for colliders in Transform area to interact with
-    void OnEKey(Transform);
+    void OnEKeyPressed();
 }
 ```
 
@@ -81,6 +82,22 @@ Handles interaction between character and NPCs
 
 ####Inventory Controller
 Handles interaction between character and NPCs
+
+```C#
+class InteractionContoller
+{
+    // This dictionary will allow specific actions (ex: open the confirmation box for chopping down trees
+    //   or opening a storage container in a house) 
+    Dictionary <Collider, IAction> reactions;
+    
+    // This model will hold the current model showing and the item selected
+    InventoryModel model;
+
+    MousePressed()
+    MouseReleased()
+    
+}
+```
 
 ##View Controllers
 These controllers listen for changes in the Model and react by informing Unity of necessary changes to the View.
