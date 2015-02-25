@@ -93,9 +93,21 @@ class InteractionContoller
     // This model will hold the current model showing and the item selected
     InventoryModel model;
 
+    // These will handle checking for where the mouse is clicked on the inventory gui
     MousePressed()
     MouseReleased()
     
+}
+```
+
+```C#
+class GUIFrameController
+{
+    // This dictionary will allow specific actions based on which button on the GUI is pressed 
+    Dictionary <string, IAction> reactions;    
+    
+   // Handles button action
+   ButtonPressed(string);
 }
 ```
 
