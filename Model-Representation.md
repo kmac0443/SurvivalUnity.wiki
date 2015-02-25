@@ -128,7 +128,7 @@ public class ResourceObject
 }
 ```
 
-![](https://drive.google.com/file/d/0B382thoOQw3SS0dDSm55TnpNWjQ/view?usp=sharing)
+[Meter UML](https://drive.google.com/file/d/0B382thoOQw3SS0dDSm55TnpNWjQ/view?usp=sharing)
 
 ###Meters
 ```C#
