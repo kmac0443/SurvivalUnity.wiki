@@ -128,20 +128,19 @@ class CharacterListener
 
 ####NPC Movement Controller
 ```C#
-class CharacterListener
+class NPCListener
 {
-    //When Character is changed, update character/inventory on screen.
-    void OnCharacterChanged()
-    void OnInventoryChanged()
+    //When NPC is changed, update NPCs on screen.
+    void OnNPCChanged()
 }
 ```
 
 ####Meter View Controller
 ```C#
-class NPCListener
+class MeterListener
 {
-    //When NPC is changed, update NPCs on screen.
-    void OnNPCChanged()
+    //When Meter changed, update Meters on screen.
+    void OnMeterChanged()
 }
 ```
 
