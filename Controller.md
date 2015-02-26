@@ -121,15 +121,16 @@ These controllers listen for changes in the Model and react by informing Unity o
 class CharacterListener
 {
     //When Character is changed, update character/inventory on screen.
-    void OnCharacterChanged()
+    void OnCharacterChanged(Player player)
     {
-
-
+       Change player location?
+       Change player iventory?
+       Change player which way looking?
     }
 
     void OnInventoryChanged(Inventory inventory)
     {
-
+        Update gui with inventory and any item being held
     }
 }
 ```
@@ -139,7 +140,13 @@ class CharacterListener
 class NPCListener
 {
     //When NPC is changed, update NPCs on screen.
-    void OnNPCChanged()
+    void OnNPCChanged(NPCList npcs)
+    {
+       foreach(NPC in npcs)
+       {
+          update location
+       }
+    }
 }
 ```
 
