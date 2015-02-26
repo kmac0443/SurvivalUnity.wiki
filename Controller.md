@@ -140,7 +140,11 @@ class NPCListener
 class MeterListener
 {
     //When Meter changed, update Meters on screen.
-    void OnMeterChanged()
+    void OnMeterChanged(MeterList meters)
+    {
+       For each meter in meters
+          Update meter gui
+    }
 }
 ```
 
@@ -149,7 +153,11 @@ class MeterListener
 class GUIListener
 {
     //When GUI is changed, update GUI on screen.
-    void OnGUIChanged()
+    void OnGUIChanged(GUIModel gui)
+    {
+       Currentgui.visable = false
+       Newgui.visible = true
+    }
 }
 ```
 
@@ -158,7 +166,11 @@ class GUIListener
 class EnvironmentListener
 {
     //When Environment is changed, update the environment
-    void OnEnvironmentChanged()
+    void OnEnvironmentChanged(Environment environment) 
+    {
+      For each resourceobject in environment
+         Change image
+    }
 }
 ```
 
@@ -167,6 +179,9 @@ class EnvironmentListener
 class SceneListener
 {
     //When Scene is changed, update scene.
-    void OnSceneChanged()
+    void OnSceneChanged(SceneModel scene) 
+    {
+       Unity.changescene(scene.currentscene)
+    }
 }
 ```
