@@ -117,13 +117,57 @@ These controllers listen for changes in the Model and react by informing Unity o
 ![](https://www.lucidchart.com/publicSegments/view/54eb8ebb-f828-4f28-ae4f-38a80a00804f/image.png)
 
 ####Character Movement Controller
-Handles changes to character position
+```C#
+class CharacterListener
+{
+    //When Character is changed, update character/inventory on screen.
+    void OnCharacterChanged()
+    void OnInventoryChanged()
+}
+```
 
 ####NPC Movement Controller
-Handles npc movement when not interacting with character
+```C#
+class CharacterListener
+{
+    //When Character is changed, update character/inventory on screen.
+    void OnCharacterChanged()
+    void OnInventoryChanged()
+}
+```
 
 ####Meter View Controller
-Shows changes to the meters from the Model in Unity
+```C#
+class NPCListener
+{
+    //When NPC is changed, update NPCs on screen.
+    void OnNPCChanged()
+}
+```
 
-####Inventory View Controller
-Handles opening/closing inventory gui.
+####GUI Controller
+```C#
+class GUIListener
+{
+    //When GUI is changed, update GUI on screen.
+    void OnGUIChanged()
+}
+```
+
+####Environment Controller
+```C#
+class EnvironmentListener
+{
+    //When Environment is changed, update the environment
+    void OnEnvironmentChanged()
+}
+```
+
+####Scene Controller
+```C#
+class SceneListener
+{
+    //When Scene is changed, update scene.
+    void OnSceneChanged()
+}
+```
