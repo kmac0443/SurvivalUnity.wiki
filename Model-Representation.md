@@ -129,6 +129,8 @@ public class ResourceObject
 ```
 
 [Meter UML](https://drive.google.com/file/d/0B382thoOQw3SS0dDSm55TnpNWjQ/view?usp=sharing)
+[Meter To UI 1/2](https://www.lucidchart.com/publicSegments/view/54ef6a33-a130-4b7f-b0e4-74cc0a008a99)
+[Meter To UI 2/2](https://www.lucidchart.com/publicSegments/view/54ef6d44-3e80-40fe-8905-5e350a004805/image.pdf)
 
 ###Meters
 ```C#
