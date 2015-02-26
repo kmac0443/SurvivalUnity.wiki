@@ -122,7 +122,15 @@ class CharacterListener
 {
     //When Character is changed, update character/inventory on screen.
     void OnCharacterChanged()
-    void OnInventoryChanged()
+    {
+
+
+    }
+
+    void OnInventoryChanged(Inventory inventory)
+    {
+
+    }
 }
 ```
 
@@ -142,7 +150,7 @@ class MeterListener
     //When Meter changed, update Meters on screen.
     void OnMeterChanged(MeterList meters)
     {
-       For each meter in meters
+       foreach(meter in meters)
           Update meter gui
     }
 }
@@ -168,8 +176,8 @@ class EnvironmentListener
     //When Environment is changed, update the environment
     void OnEnvironmentChanged(Environment environment) 
     {
-      For each resourceobject in environment
-         Change image
+      foreach (resource in environment.ResourceObjects)
+         unity.changeimage(resource)
     }
 }
 ```
