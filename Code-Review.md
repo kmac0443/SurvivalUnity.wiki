@@ -1,1 +1,1 @@
-We have completed the Code Review.
+We have completed the 50 minute code review and the 10 minute post mortem
