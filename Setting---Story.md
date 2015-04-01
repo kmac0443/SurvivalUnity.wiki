@@ -12,7 +12,7 @@ The Campi Flegrei supervolcano under Italy has exploded and is spewing ash into 
 # Story
 Character Back-stories (dependent on the character you start as)
 
-Blacksmith - 
+Blacksmith - [Heinrich](https://github.com/kmac0443/SurvivalUnity/wiki/Blacksmith---Back-Story)
 
 Farmer - 
 
