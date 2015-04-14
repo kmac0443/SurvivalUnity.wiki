@@ -6,4 +6,4 @@
 * [Design Document] (https://drive.google.com/file/d/0B382thoOQw3SaFZOSHNfUmZlR3c/view?usp=sharing)
 * [Test Plan and Specification] (https://drive.google.com/file/d/0B382thoOQw3Sd3I2QkVwNWQ1ZXc/view?usp=sharing)
 * [[Code Review Performed|Code-Review]]
-* Video Report of Project
+* [Video Report of Project] (https://drive.google.com/file/d/0B382thoOQw3SSXdYd2lOdUdoRkU/view?usp=sharing)
