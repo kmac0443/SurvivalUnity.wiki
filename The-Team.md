@@ -12,7 +12,7 @@ Wyatt Hepler (wyatt.hepler@gmail.com) - Lead Unity Developer
 
 Bill McGreaham (machinegunhairy@gmail.com) - Creative Director
 
-Daniel Ricks (daniel.ricks2@gmail.com) - Assistant Creative Director
+Daniel Ricks (daniel.ricks4@gmail.com) - Assistant Creative Director
 
 Eric Hatch (ehatch90@gmail.com) - Manager
 
